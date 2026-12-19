@@ -1,3 +1,5 @@
+import { getReply } from './rag.js';
+
 const chatForm = document.getElementById('chat-form');
 const chatInput = document.getElementById('chat-input');
 const messages = document.getElementById('chat-messages');
@@ -8,15 +10,23 @@ function addMessage(text, sender) {
   message.textContent = text;
   messages.append(message);
   messages.scrollTop = messages.scrollHeight;
+  return message;
 }
 
 // Form submission supports both Enter and the Send button.
-chatForm.addEventListener('submit', event => {
+chatForm.addEventListener('submit', async event => {
   event.preventDefault();
   const text = chatInput.value.trim();
   if (!text) return;
   addMessage(text, 'user');
-  addMessage('soon', 'bot');
+  const reply = addMessage('Thinking...', 'bot');
   chatInput.value = '';
   chatInput.focus();
+  try {
+    reply.textContent = await getReply(text);
+  } catch (error) {
+    console.error('Chat reply failed:', error);
+    reply.textContent = "Sorry, I couldn't load a reply. Please try again.";
+  }
+  messages.scrollTop = messages.scrollHeight;
 });
