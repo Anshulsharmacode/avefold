@@ -5,10 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Profile</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="chat.css">
   <script src="script.js" defer></script>
+  <script src="chat.js" defer></script>
 </head>
 <body>
-  <main class="profile">
+  <main class="page">
+  <div class="profile">
     <button id="theme" type="button" aria-pressed="false">Dark mode</button>
     <div class="avatar" id="avatar" aria-hidden="true"></div>
     <h1 id="name"></h1>
@@ -18,6 +21,15 @@
       <ul id="skills"></ul>
     </section>
     <p id="error" role="alert" hidden></p>
+  </div>
+  <div class="chat" aria-labelledby="chat-title">
+    <h2 id="chat-title">Chat</h2>
+    <div class="chat-messages" id="chat-messages" role="log" aria-live="polite"></div>
+    <form id="chat-form">
+      <input id="chat-input" aria-label="Your message" placeholder="Write a message…" autocomplete="off" required>
+      <button type="submit">Send</button>
+    </form>
+  </div>
   </main>
 </body>
 </html>
