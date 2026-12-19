@@ -1,0 +1,11 @@
+Name: Anshul Sharma
+Role: SDE
+Skills: Node, Agent, Python
+light background: #eef2ff
+light card: #ffffff
+light text: #17213a
+light accent: #4338ca
+dark background: #111827
+dark card: #1f2937
+dark text: #f3f4f6
+dark accent: #a5b4fc
