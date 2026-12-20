@@ -8,6 +8,24 @@ For the additional feature, I added a chatbot to the profile card
 
 Users can ask questions about me, and the chatbot finds the most relevant answer from my predefined information. I implemented this completely on the client side, so it does not need an LLM, backend server, API key, or external API call
 
+## Chat screenshots
+
+### 1
+
+![Chat screenshot 1](ChatSS/image.png)
+
+### 2
+
+![Chat screenshot 2](ChatSS/image2.png)
+
+### 3
+
+![Chat screenshot 3](ChatSS/image3.png)
+
+### 4
+
+![Chat screenshot 4](ChatSS/image4.png)
+
 ## How it works
 
 1. The profile card loads its name, role, skills and theme colors from `Data.txt`.
