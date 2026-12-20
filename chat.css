@@ -11,7 +11,31 @@
   color: var(--text);
   box-shadow: 0 12px 36px #0002;
 }
-.chat h2 { margin: 0 0 14px; }
+.chat-heading { position: relative; display: flex; align-items: center; gap: 8px; margin-bottom: 14px; }
+.chat h2 { margin: 0; }
+.chat #chat-info {
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  border: 1px solid var(--accent);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--accent);
+  font: bold 13px/1 Georgia, serif;
+  cursor: pointer;
+}
+#chat-info-popup {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  z-index: 1;
+  padding: 8px 12px;
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--text);
+  box-shadow: 0 4px 12px #0002;
+}
 .chat-messages {
   height: 180px;
   overflow-y: auto;

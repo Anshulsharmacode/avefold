@@ -23,7 +23,11 @@
     <p id="error" role="alert" hidden></p>
   </div>
   <div class="chat" aria-labelledby="chat-title">
-    <h2 id="chat-title">Chat</h2>
+    <div class="chat-heading">
+      <h2 id="chat-title">Chat</h2>
+      <button id="chat-info" type="button" aria-label="Chat information" aria-expanded="false" aria-controls="chat-info-popup">i</button>
+      <div id="chat-info-popup" hidden>No LLM Call</div>
+    </div>
     <div class="chat-messages" id="chat-messages" role="log" aria-live="polite"></div>
     <form id="chat-form">
       <input id="chat-input" aria-label="Your message" placeholder="Write a message…" autocomplete="off" required>
